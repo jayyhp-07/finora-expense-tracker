@@ -1,0 +1,1 @@
+import{b as e,y as t}from"./index-e0mh_qV2.js";function n(n,r,i){return function(n,r,i){let a=t(n,i?.in);return isNaN(r)?e(i?.in||n,NaN):(r&&a.setDate(a.getDate()+r),a)}(n,-r,i)}export{n as t};
